@@ -11,6 +11,7 @@
   <a href="https://github.com/quickagent-lab/hermitCrab"><img alt="HermitCrab" src="https://img.shields.io/badge/Brain-HermitCrab%207MB-0284c7?style=for-the-badge"></a>
   <a href="https://github.com/quickagent-lab/quick3d"><img alt="Quick3D" src="https://img.shields.io/badge/3D-Quick3D%20WGSL-6366f1?style=for-the-badge"></a>
   <a href="https://github.com/quickagent-lab/quickoffice"><img alt="QuickOffice" src="https://img.shields.io/badge/Office-QuickOffice%20Pure--Rust-d97706?style=for-the-badge"></a>
+  <a href="https://github.com/quickagent-lab/quickdicom"><img alt="QuickDICOM" src="https://img.shields.io/badge/Medical-QuickDICOM%203D-0891b2?style=for-the-badge"></a>
 </p>
 
 ---
@@ -37,6 +38,7 @@ Most AI tools today are thin Electron wrappers around chat boxes, burning 30 tur
 | [**HermitCrab (寄居蟹)**](https://github.com/quickagent-lab/hermitCrab) | **Non-Transformer Tiny Reasoning Brain** | `780 KB` `8×8` non-commutative operator brain (`HCOM1`), no Softmax / no wide FFN, decoupled perception + SQLite WAL continual memory, readable `nested_q_expr`, `~7 MB` / `~2.8 ms` pure CPU Rust | AGPL-3.0 / Commercial |
 | [**Quick3D**](https://github.com/quickagent-lab/quick3d) | **Zero-Blender AI 3D & GPU Path Tracer** | Single native binary (MCP + CLI + JS-VM), 13 deterministic semantic selectors, exact BVH geometry & contact linter, WGSL GPU path tracer + AOV denoiser, `.glb` / `.obj` / `.q3d` | Apache-2.0 |
 | [**QuickOffice**](https://github.com/quickagent-lab/quickoffice) | **Zero-Office Pure-Rust Document Engine** | Single native binary (MCP + CLI + JS-VM) for **Word (`.docx`)**, **Excel (`.xlsx` live formulas)**, **PowerPoint (`.pptx` + SVG-to-Native-PPTX compiler)**, and **PDF (`.pdf`)** | Apache-2.0 |
+| [**QuickDICOM**](https://github.com/quickagent-lab/quickdicom) | **Zero-VTK/ITK DICOM & WGPU 3D Volume Engine** | 16-bit HU DICOM, 2×2 MPR/MIP, **WGPU 3D-texture real-time ray marching**, **Surface Nets STL/GLB export bridged to Quick3D**, Anatomical `A/P/L/R/S/I` cube (`qa-3d-iced`), PHI anonymization & MCP Server | Apache-2.0 |
 
 ---
 
@@ -58,6 +60,7 @@ flowchart TB
   subgraph Engines["Standalone Pure-Rust MCP / CLI / JS-VM Engines · 独立引擎"]
     Q3D["Quick3D (Parametric 3D · BVH Lint · WGSL Path Tracer)"]
     QOF["QuickOffice (Word · Excel · SVG→PPTX · PDF)"]
+    QDM["QuickDICOM (DICOM · WGPU 3D Volume · Surface Nets STL/GLB)"]
   end
 
   QA --> VM
@@ -65,8 +68,11 @@ flowchart TB
   QA --> HC
   VM --> Q3D
   VM --> QOF
+  VM --> QDM
+  QDM -- "MeshData / Camera3D / qa-3d-iced" --> Q3D
   CC -- "MCP / CLI / JS-VM" --> Q3D
   CC -- "MCP / CLI / JS-VM" --> QOF
+  CC -- "MCP / CLI" --> QDM
 ```
 
 ---
@@ -89,6 +95,11 @@ flowchart TB
 | ![Word Studio](https://raw.githubusercontent.com/quickagent-lab/quickoffice/main/assets/showcase/word_studio.png) | ![Excel Studio](https://raw.githubusercontent.com/quickagent-lab/quickoffice/main/assets/showcase/excel_studio.png) |
 | **PowerPoint Studio (`.pptx` + SVG Compiler)** | **PDF Studio (`.pdf`)** |
 | ![PPT Studio](https://raw.githubusercontent.com/quickagent-lab/quickoffice/main/assets/showcase/ppt_studio.png) | ![PDF Studio](https://raw.githubusercontent.com/quickagent-lab/quickoffice/main/assets/showcase/pdf_studio.png) |
+
+#### QuickDICOM — Pure-Rust WGPU 3D Volume Rendering & Surface Nets → Quick3D Bridge
+| 2×2 Quad MPR + 3D Volume | WGPU 3D Texture Bone | Surface Nets → Quick3D Path Tracing |
+| :---: | :---: | :---: |
+| ![Quad MPR 3D](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/quad_mpr_3d.png) | ![WGPU Bone](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/wgpu_bone_3d.png) | ![Quick3D Bone Path Trace](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/quick3d_bone_pathtrace.png) |
 
 ---
 
