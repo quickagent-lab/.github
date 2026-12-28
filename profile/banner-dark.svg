@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071612"/>
+      <stop offset="52%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0c1526"/>
+    </linearGradient>
+    <linearGradient id="logoGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="accentBarDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="dotsDark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#94a3b8" opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="278" rx="22" fill="url(#bgDark)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="278" rx="22" fill="url(#dotsDark)"/>
+  <rect x="1" y="1" width="1198" height="5" rx="2" fill="url(#accentBarDark)"/>
+
+  <!-- Decorative subtle nodes on right -->
+  <g opacity="0.22" stroke="#34d399" stroke-width="1.5" fill="none">
+    <circle cx="1065" cy="96" r="56"/>
+    <circle cx="1065" cy="96" r="92" stroke-dasharray="5 6"/>
+    <line x1="940" y1="188" x2="1065" y2="96"/>
+    <line x1="1065" y1="96" x2="1152" y2="195"/>
+    <circle cx="940" cy="188" r="6" fill="#34d399"/>
+    <circle cx="1065" cy="96" r="8" fill="#10b981"/>
+    <circle cx="1152" cy="195" r="6" fill="#22d3ee"/>
+  </g>
+
+  <!-- Brand Emblem -->
+  <g transform="translate(56, 56)">
+    <rect width="74" height="74" rx="18" fill="url(#logoGradDark)"/>
+    <circle cx="37" cy="36" r="19" fill="none" stroke="#ffffff" stroke-width="6.5"/>
+    <path d="M40 42 C46 39, 54 44, 57 54 C48 54, 41 49, 40 42 Z" fill="#a7f3d0"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <text x="152" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">QuickAgent Lab</text>
+  <text x="154" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#cbd5e1">Pure-Rust AI-Native Infrastructure · Beyond Chat Wrappers &amp; Static Vector RAG</text>
+  <text x="154" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="500" fill="#94a3b8">纯 Rust 原生 AI 基础设施实验室：CodeAct 代码编排 · 寄居蟹算子推理记忆 · 零 Electron 3D / Office / 全栈创作引擎</text>
+
+  <!-- 4 Capability Pills (symmetric 56px left/right margins across 1088px) -->
+  <g transform="translate(56, 198)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="236" height="38" rx="19" fill="#06281e" stroke="#10b981" stroke-width="1.2"/>
+    <circle cx="20" cy="19" r="5" fill="#34d399"/>
+    <text x="34" y="23.5" fill="#a7f3d0">CodeAct JS-VM · Observer</text>
+
+    <rect x="250" y="0" width="282" height="38" rx="19" fill="#082032" stroke="#38bdf8" stroke-width="1.2"/>
+    <circle cx="270" cy="19" r="5" fill="#38bdf8"/>
+    <text x="284" y="23.5" fill="#bae6fd">HermitCrab · 7MB / 2.8ms Brain</text>
+
+    <rect x="546" y="0" width="266" height="38" rx="19" fill="#171738" stroke="#818cf8" stroke-width="1.2"/>
+    <circle cx="566" cy="19" r="5" fill="#818cf8"/>
+    <text x="580" y="23.5" fill="#c7d2fe">Quick3D · Zero-Blender WGSL</text>
+
+    <rect x="826" y="0" width="262" height="38" rx="19" fill="#2b1e08" stroke="#fbbf24" stroke-width="1.2"/>
+    <circle cx="846" cy="19" r="5" fill="#fbbf24"/>
+    <text x="860" y="23.5" fill="#fde68a">QuickOffice · Pure-Rust Office</text>
+  </g>
+</svg>
