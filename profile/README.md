@@ -96,10 +96,10 @@ flowchart TB
 | **PowerPoint Studio (`.pptx` + SVG Compiler)** | **PDF Studio (`.pdf`)** |
 | ![PPT Studio](https://raw.githubusercontent.com/quickagent-lab/quickoffice/main/assets/showcase/ppt_studio.png) | ![PDF Studio](https://raw.githubusercontent.com/quickagent-lab/quickoffice/main/assets/showcase/pdf_studio.png) |
 
-#### QuickDICOM — Real `LIDC-IDRI-0068` (`512×512×261`) Pure-Rust 4× MSAA Fresnel 3D CT (< 0.9s, Zero Python)
-| Fresnel X-Ray Multi-Layer + 3D Callouts | Exploded Anatomy + Live CT Slice Plane | Realistic Studio PBR / Nebula |
+#### QuickDICOM — Real `LIDC-IDRI-0068` (`512×512×261`) Pure-Rust 4× MSAA Clinical Studio & Mini QuickAgent
+| Desktop Clinical Studio + Mini QuickAgent | Clinical Coral 4× MSAA + 3D Callouts | Exploded Anatomy + Emerald CT Slice Plane |
 | :---: | :---: | :---: |
-| ![Thorax X-Ray](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/thorax_xray_annotated.png) | ![Thorax Exploded](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/thorax_exploded_layers.png) | ![Thorax Realistic](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/thorax_realistic_3d.png) |
+| ![QuickDICOM UI](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/ui_mini_agent.png) | ![Thorax X-Ray](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/thorax_xray_annotated.png) | ![Thorax Exploded](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/thorax_exploded_layers.png) |
 
 ---
 
