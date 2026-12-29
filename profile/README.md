@@ -96,10 +96,10 @@ flowchart TB
 | **PowerPoint Studio (`.pptx` + SVG Compiler)** | **PDF Studio (`.pdf`)** |
 | ![PPT Studio](https://raw.githubusercontent.com/quickagent-lab/quickoffice/main/assets/showcase/ppt_studio.png) | ![PDF Studio](https://raw.githubusercontent.com/quickagent-lab/quickoffice/main/assets/showcase/pdf_studio.png) |
 
-#### QuickDICOM — Pure-Rust WGPU 3D Volume Rendering & Surface Nets → Quick3D Bridge
-| 2×2 Quad MPR + 3D Volume | WGPU 3D Texture Bone | Surface Nets → Quick3D Path Tracing |
+#### QuickDICOM — Pure-Rust Fresnel X-Ray Multi-Layer 3D CT, Exploded View & Quick3D Bridge
+| Fresnel X-Ray Thorax + 3D Callouts | Exploded Anatomy + Slice Plane | Surface Nets Skeleton → Quick3D Path Tracing |
 | :---: | :---: | :---: |
-| ![Quad MPR 3D](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/quad_mpr_3d.png) | ![WGPU Bone](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/wgpu_bone_3d.png) | ![Quick3D Bone Path Trace](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/quick3d_bone_pathtrace.png) |
+| ![Thorax X-Ray](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/thorax_xray_annotated.png) | ![Thorax Exploded](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/thorax_exploded_layers.png) | ![Quick3D Skeleton Path Trace](https://raw.githubusercontent.com/quickagent-lab/quickdicom/main/assets/showcase/quick3d_bone_pathtrace.png) |
 
 ---
 
